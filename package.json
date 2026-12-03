@@ -4,7 +4,8 @@
   "description": "Measure the area of a lamp yard",
   "main": "index.js",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "verify:records": "node verify/yard-meter-records.cjs"
   },
   "license": "MIT",
   "dependencies": {
