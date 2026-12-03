@@ -1,0 +1,14 @@
+{
+  "name": "yard-meter-lab",
+  "version": "1.0.0",
+  "description": "Measure the area of a lamp yard",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/helpers": "7.5.1",
+    "@turf/meta": "7.5.1"
+  }
+}
